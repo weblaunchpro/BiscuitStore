@@ -1,0 +1,25 @@
+[
+    {
+        "id": 1,
+        "name": "Classic Butter Biscuits",
+        "description": "Our signature buttery biscuits made with premium ingredients. Perfect with tea or coffee.",
+        "price": 8.99,
+        "category": "sweet",
+        "image": "images/butterBiscuits.jpg",
+        "ingredients": ["Flour", "Butter", "Sugar", "Eggs", "Vanilla"],
+        "in_stock": true,
+        "featured": true
+    },
+  
+    {
+        "id": 4,
+        "name": "Honey Oat Biscuits",
+        "description": "Wholesome oat biscuits sweetened with pure honey. Healthy and delicious.",
+        "price": 10.25,
+        "category": "sweet",
+        "image": "images/honeyoat.jpg",
+        "ingredients": ["Oats", "Flour", "Honey", "Butter", "Cinnamon"],
+        "in_stock": true,
+        "featured": true
+    }
+] 
